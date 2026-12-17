@@ -291,3 +291,9 @@ h3{font-size:20px}
   .top.open .nav a:last-child{border-bottom:0}
   .top.open .nav .nav-tel{display:block;color:var(--blue)}
 }
+
+/* social links in the footer (Adam, 17 Dec 2026) */
+.social{display:flex;gap:10px;list-style:none;margin:6px 0 4px;padding:0}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #DCCDB2;background:#fff;color:var(--blue);transition:background .15s,color .15s,border-color .15s}
+.social a:hover,.social a:focus-visible{background:var(--blue);border-color:var(--blue);color:#fff}
+.social svg{width:20px;height:20px}
